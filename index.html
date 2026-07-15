@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datenschutzerklärung — TheOverlander</title>
+<style>
+  :root {
+    --bg: #faf6ef; --text: #211d17; --strong: #16130f;
+    --muted: #6f6759; --accent: #c4702a; --line: rgba(33,29,23,0.14);
+    --surface: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #16130f; --text: #e8e1d4; --strong: #f7f2e8;
+      --muted: #9c9384; --accent: #d07f38; --line: rgba(242,236,225,0.14);
+      --surface: #201c16; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+    font-family: -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-size: 16px; line-height: 1.65; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 48px 22px 80px; }
+  .eyebrow { font-family: ui-monospace, Menlo, monospace; font-size: 11px;
+    letter-spacing: 2.5px; text-transform: uppercase; color: var(--accent);
+    font-weight: 700; margin: 0 0 10px; }
+  h1 { font-size: 30px; font-weight: 800; letter-spacing: -0.5px;
+    color: var(--strong); margin: 0 0 4px; }
+  .stand { color: var(--muted); font-size: 14px; margin: 0 0 28px; }
+  h2 { font-size: 19px; font-weight: 700; color: var(--strong); margin: 36px 0 10px; }
+  h3 { font-size: 16px; font-weight: 700; color: var(--strong); margin: 22px 0 6px; }
+  p, li { color: var(--text); }
+  ul { padding-left: 22px; }
+  a { color: var(--accent); }
+  .kurz { background: var(--surface); border: 1px solid var(--line);
+    border-left: 3px solid var(--accent); border-radius: 0 10px 10px 0;
+    padding: 16px 20px; margin: 24px 0; }
+  .kurz b { color: var(--strong); }
+  .muted { color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="eyebrow">TheOverlander</p>
+  <h1>Datenschutzerklärung</h1>
+  <p class="stand">Stand: Juli 2026 · Gilt für die iOS- und Android-App „TheOverlander"</p>
+
+  <div class="kurz">
+    <b>Das Wichtigste in Kürze:</b> TheOverlander speichert alle deine Daten
+    <b>ausschließlich lokal auf deinem Gerät</b>. Es gibt kein Benutzerkonto, kein Tracking,
+    keine Analyse-Tools, keine Werbung und keinen Verkauf von Daten. Nur wenn du die
+    optionale KI-Beleganalyse nutzt, wird das jeweilige Foto zur Auswertung an unseren
+    Server übertragen — mehr dazu unter Punkt 3.
+  </div>
+
+  <h2>1. Verantwortlicher</h2>
+  <p>
+    Tim Hornung<br>
+    E-Mail: <a href="mailto:tim_hornung@yahoo.de">tim_hornung@yahoo.de</a>
+  </p>
+  <p>Bei Fragen zum Datenschutz kannst du dich jederzeit an diese Adresse wenden.</p>
+
+  <h2>2. Lokale Datenspeicherung (Grundprinzip)</h2>
+  <p>
+    Alle Inhalte, die du in der App anlegst — Fahrzeugdaten, Tank-, Service- und
+    Reparatureinträge, Dokumente und Belege (Fotos/PDFs), Reisen mit GPX-Tracks,
+    Camp-Spots, Wunschliste und Einstellungen — werden <b>ausschließlich lokal auf
+    deinem Gerät</b> gespeichert. Es findet keine Übertragung an uns oder Dritte statt,
+    und wir haben keinerlei Zugriff auf diese Daten.
+  </p>
+  <p class="muted">
+    Hinweis: Geräte-Backups (z. B. iCloud- oder Google-Backups) können die lokalen
+    App-Daten enthalten. Diese Backups liegen in deiner Verantwortung und unterliegen
+    den Datenschutzbestimmungen des jeweiligen Anbieters.
+  </p>
+
+  <h2>3. KI-Beleganalyse (optional)</h2>
+  <p>
+    Die App bietet die Möglichkeit, Tankbelege und Rechnungen automatisch auswerten zu
+    lassen (z. B. Betrag, Datum, Händler) und Beschreibungen von Reparaturen in
+    Stichpunkte zusammenzufassen. Diese Funktion wird <b>nur aktiv, wenn du sie
+    nutzt</b> — also z. B. einen Beleg scannst oder eine Analyse anstößt.
+  </p>
+  <h3>Was wird übertragen?</h3>
+  <ul>
+    <li>das jeweilige Foto bzw. PDF des Belegs oder der von dir eingegebene Text,</li>
+    <li>eine zufällig erzeugte, gerätebezogene Kennung (UUID), die keinen Rückschluss
+        auf deine Person zulässt und ausschließlich der fairen Verteilung des
+        Nutzungskontingents dient.</li>
+  </ul>
+  <h3>Wohin wird übertragen?</h3>
+  <p>
+    Die Daten werden über unseren eigenen Vermittlungs-Server (Serverstandort: Deutschland)
+    an die Anthropic PBC (USA) übermittelt, deren KI-Modell die Auswertung durchführt.
+    Die Übermittlung in die USA erfolgt auf Grundlage des EU-US Data Privacy Framework
+    bzw. der EU-Standardvertragsklauseln. Anthropic verwendet über die API übermittelte
+    Inhalte <b>nicht zum Training</b> ihrer Modelle und löscht sie nach kurzer Zeit
+    (Details: <a href="https://www.anthropic.com/legal/privacy">Anthropic Privacy Policy</a>).
+    Auf unserem Server werden die Inhalte nur durchgeleitet und nicht dauerhaft gespeichert.
+  </p>
+  <p>
+    Das Analyseergebnis wird zurück an deine App gesendet und dort — wie alle anderen
+    Daten — nur lokal gespeichert. Rechtsgrundlage ist deine Einwilligung durch die
+    aktive Nutzung der Funktion (Art. 6 Abs. 1 lit. a DSGVO). Wenn du die Funktion nicht
+    nutzt, verlässt kein Beleg dein Gerät.
+  </p>
+
+  <h2>4. Wechselkurse</h2>
+  <p>
+    Für die Umrechnung von Fremdwährungen (z. B. Tanken im Ausland) ruft die App
+    aktuelle Wechselkurse vom öffentlichen Dienst
+    <a href="https://frankfurter.dev">Frankfurter</a> ab (Datenbasis: Europäische
+    Zentralbank). Dabei wird technisch bedingt deine IP-Adresse übertragen; Inhalte
+    deiner App-Daten werden nicht übermittelt.
+  </p>
+
+  <h2>5. Berechtigungen der App</h2>
+  <ul>
+    <li><b>Kamera:</b> zum Scannen von Dokumenten und Belegen. Aufnahmen werden lokal
+        gespeichert (bzw. bei aktiver Nutzung der KI-Analyse gemäß Punkt 3 übertragen).</li>
+    <li><b>Fotos:</b> zum Auswählen vorhandener Bilder (Belege, Fahrzeugfoto).</li>
+    <li><b>Standort:</b> optional zum Markieren von Camp-Spots. Standortdaten werden
+        ausschließlich lokal gespeichert und niemals übertragen.</li>
+    <li><b>Mitteilungen:</b> für lokale Erinnerungen (z. B. TÜV, Service). Es werden
+        keine Push-Server verwendet.</li>
+  </ul>
+
+  <h2>6. Speicherdauer und Löschung</h2>
+  <p>
+    Deine Daten bleiben gespeichert, bis du sie in der App löschst oder die App
+    deinstallierst. Mit der Deinstallation werden alle lokalen Daten von deinem Gerät
+    entfernt. Auf unserem Vermittlungs-Server werden keine Inhalte dauerhaft
+    gespeichert; die gerätebezogene Kennung kannst du durch eine Anfrage an die oben
+    genannte E-Mail-Adresse löschen lassen.
+  </p>
+
+  <h2>7. Deine Rechte</h2>
+  <p>
+    Dir stehen die Rechte auf Auskunft, Berichtigung, Löschung, Einschränkung der
+    Verarbeitung, Datenübertragbarkeit und Widerspruch zu (Art. 15–21 DSGVO) sowie das
+    Recht auf Beschwerde bei einer Datenschutz-Aufsichtsbehörde (Art. 77 DSGVO). Da fast
+    alle Daten ausschließlich lokal auf deinem Gerät liegen, kannst du die meisten
+    dieser Rechte direkt in der App selbst ausüben. Für alles Weitere erreichst du uns
+    unter der oben genannten E-Mail-Adresse.
+  </p>
+
+  <h2>8. Änderungen</h2>
+  <p>
+    Wir passen diese Datenschutzerklärung an, wenn sich die App oder die Rechtslage
+    ändert. Die jeweils aktuelle Fassung findest du unter dieser Adresse; das Datum
+    oben zeigt den Stand.
+  </p>
+</div>
+</body>
+</html>
